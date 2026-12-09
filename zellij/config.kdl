@@ -10,3 +10,10 @@ ui {
         rounded_corners true
     }
 }
+
+keybinds {
+    // Leave Option+Left/Right to the shell for word movement.
+    shared_except "locked" {
+        unbind "Alt Left" "Alt Right"
+    }
+}
