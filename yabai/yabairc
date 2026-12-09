@@ -34,6 +34,9 @@ done
 "$YABAI_BIN" -m config window_gap     7
 "$YABAI_BIN" -m config window_placement second_child
 
+# Warp the cursor to the window that yabai focuses (window, space and display focus).
+"$YABAI_BIN" -m config mouse_follows_focus on
+
 # Keep every window fully opaque.
 "$YABAI_BIN" -m config window_opacity off
 "$YABAI_BIN" -m config active_window_opacity 1.0
