@@ -2,8 +2,11 @@
 
 add_newline = false
 palette = "dracula"
-format = "$username$hostname$directory$git_branch$git_status$nodejs$python$line_break$character"
+format = "${env_var.SSH_CONNECTION}$username$hostname$directory$git_branch$git_status$nodejs$python$line_break$character"
 right_format = "$cmd_duration$time"
+
+[env_var.SSH_CONNECTION]
+format = "[ SSH ](bold fg:background bg:red) "
 
 [username]
 show_always = true
