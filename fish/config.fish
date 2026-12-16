@@ -53,6 +53,10 @@ function rdry
     rsync -ahnvi --delete $argv
 end
 
+if type -q mise
+    mise activate fish | source
+end
+
 if type -q fzf
     fzf --fish | source
 end
