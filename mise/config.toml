@@ -1,0 +1,5 @@
+[tools]
+bun = "latest"
+
+[env]
+BUN_INSTALL_CACHE_DIR = "{{env.HOME}}/.cache/bun"

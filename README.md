@@ -11,6 +11,7 @@ Managed and symlinked via [`dotori-config`](https://github.com/mokyabun/dotori-c
 | `borders` | JankyBorders active window border config | `~/.config/borders` |
 | `fish` | Fish shell config, aliases, and tool integrations (`fzf`, `starship`, `zoxide`, `zellij`) | `~/.config/fish` |
 | `ghostty` | Ghostty terminal config | `~/.config/ghostty` |
+| `mise` | Global mise tools and environment variables | `~/.config/mise` |
 | `shell` | Plain Zsh config (`shell.zsh`) and Starship prompt (`starship.toml`) | `~/.config/shell`, `~/.config/starship.toml` |
 | `skhd` | Hotkey bindings for `yabai` | `~/.config/skhd` |
 | `yabai` | Tiling window manager config and helper scripts | `~/.config/yabai` |
