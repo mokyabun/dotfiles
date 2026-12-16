@@ -29,4 +29,4 @@ macos-option-as-alt = true
 quit-after-last-window-closed = true
 
 # Color scheme
-theme = Dracula
+theme = Iceberg Dark
